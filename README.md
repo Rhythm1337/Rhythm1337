@@ -2,14 +2,6 @@
 
 DevOps engineer working with Red Hat technologies, from India. I write about Linux, containers and servers as a hobby at rhythmdev.me.
 
-### Upstream contributions
-
-- [linux-system-roles/fapolicyd#148](https://github.com/linux-system-roles/fapolicyd/pull/148)
-- [linux-system-roles/rhc#325](https://github.com/linux-system-roles/rhc/pull/325)
-- [linux-system-roles/timesync#391](https://github.com/linux-system-roles/timesync/pull/391)
-- [linux-system-roles/postfix#277](https://github.com/linux-system-roles/postfix/pull/277)
-- [ansible-collections/community.proxysql#189](https://github.com/ansible-collections/community.proxysql/pull/189)
-
 ### Certifications
 
 **Red Hat Certified Architect in Enterprise Linux (RHCA)**, 2026
@@ -17,6 +9,14 @@ DevOps engineer working with Red Hat technologies, from India. I write about Lin
 RHCSA · RHCE · EX188 · EX280 · EX415 · EX380 · AZ-900
 
 [Verify Red Hat certifications](https://rhtapps.redhat.com/verify?certId=230-037-392) · [Details and timeline](https://rhythmdev.me/about/#certifications)
+
+### Upstream contributions
+
+- [linux-system-roles/fapolicyd#148](https://github.com/linux-system-roles/fapolicyd/pull/148)
+- [linux-system-roles/rhc#325](https://github.com/linux-system-roles/rhc/pull/325)
+- [linux-system-roles/timesync#391](https://github.com/linux-system-roles/timesync/pull/391)
+- [linux-system-roles/postfix#277](https://github.com/linux-system-roles/postfix/pull/277)
+- [ansible-collections/community.proxysql#189](https://github.com/ansible-collections/community.proxysql/pull/189)
 
 ---
 
