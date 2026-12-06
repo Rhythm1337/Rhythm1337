@@ -1,6 +1,6 @@
 ## Hi, I'm Rhythm 👋
 
-DevOps engineer working with Red Hat technologies, from India. I write about Linux, containers and the servers I run as a hobby at [rhythmdev.me](https://rhythmdev.me).
+DevOps engineer working with Red Hat technologies, from India. I write about Linux, containers and servers as a hobby at rhythmdev.me.
 
 ### Upstream contributions
 
